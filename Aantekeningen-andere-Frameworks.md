@@ -34,4 +34,13 @@ De mappenstructuur lijkt best op svelte
 
 ### Remix (Daan)
 
-- 
+- Gebaseerd op REact
+- Doet alles via de server
+- Goede caching
+- Data pre-fetching
+- JS wordt geminimaliseerd
+- Remix heeft wel een stijle leercurve
+- Niet zoveel documentatie als andere websites
+- Je MOET kennis hebben van SSR
+- De installatie geeft je niet veel keuzes
+- Overkill voor eenvoudige projecten
