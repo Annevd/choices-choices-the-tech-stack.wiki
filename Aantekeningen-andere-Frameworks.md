@@ -9,8 +9,29 @@ De mappenstructuur lijkt best op svelte
 
 ## 25/10/2024
 
-### Enhance (Rutger)
+### React & Directus (Lisa)
 
-### Wing-San (11ty)
+- Functie: library voor native UX interfaces
+- Je kan componenten gebruiken
+- Je kan React native developer gebruiken, waardoor je er een app van kan maken
+- Performance was niet heel goed, react is vrij langzaam
+- Betrouwbaarheid is wel goed, het bestaat al meer dan 10 jaar
+- Uitgebreide documentatie
+- Project setup is niet optimaal: npm install duurt 3 minuten
+- Directus is fijn in gebruik en er is uitgebreide documentatie
 
-### Larissa ()
+### 11ty & Directus (Yu-Jing)
+
+- Website is snel
+- Alleen NodeJS nodig
+- Simpel om te leren
+- Flexibiliteit met plugins en templates: EJS, Nunjunks, Readme
+- Geen grote complexe websites zoals Zalando
+- Complexe configuratie
+- Directus is vlot opgezet
+- Gebruiksvriendelijke interface en uitgebreide documentatie
+
+
+### Remix (Daan)
+
+- 
